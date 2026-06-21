@@ -1,0 +1,6 @@
+rumps
+pyaudio
+faster-whisper
+webrtcvad-wheels
+kokoro-onnx
+soundfile

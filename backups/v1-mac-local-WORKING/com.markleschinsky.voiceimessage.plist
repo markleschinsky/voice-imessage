@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.markleschinsky.voiceimessage</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/markleschinsky/Company Experiments/voice-imessage/.venv/bin/python</string>
+        <string>/Users/markleschinsky/Company Experiments/voice-imessage/main.py</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/markleschinsky/Company Experiments/voice-imessage</string>
+
+    <!-- Start at login, with no Terminal window. -->
+    <key>RunAtLoad</key>
+    <true/>
+
+    <!-- Restart if it ever crashes, but stay stopped after you choose Quit. -->
+    <key>KeepAlive</key>
+    <dict>
+        <key>SuccessfulExit</key>
+        <false/>
+    </dict>
+
+    <!-- Auto-reload whenever the code changes. -->
+    <key>WatchPaths</key>
+    <array>
+        <string>/Users/markleschinsky/Company Experiments/voice-imessage/main.py</string>
+    </array>
+
+    <key>StandardOutPath</key>
+    <string>/Users/markleschinsky/Company Experiments/voice-imessage/launchd.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/markleschinsky/Company Experiments/voice-imessage/launchd.log</string>
+</dict>
+</plist>

@@ -1,0 +1,27 @@
+# Secrets — never commit
+key.txt
+relay_token.txt
+cloud/link.conf
+
+# Private data
+conversation_export.txt
+
+# Logs
+*.log
+
+# Runtime state
+state.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS / misc
+.DS_Store
+.Rhistory
+
+# Large third-party model files (download separately — see models/README.md)
+models/*.onnx
+models/*.bin
+models/*.wav

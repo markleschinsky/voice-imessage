@@ -1,0 +1,4 @@
+{
+  "url": "wss://your-relay.example.fly.dev",
+  "token": "YOUR_RELAY_TOKEN_HERE"
+}

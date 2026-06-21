@@ -1,0 +1,4 @@
+rumps
+pyaudio
+faster-whisper
+webrtcvad-wheels
